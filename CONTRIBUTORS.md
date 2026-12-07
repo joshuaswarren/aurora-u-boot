@@ -200,7 +200,6 @@
 - [@nullr0ute](https://github.com/nullr0ute)
 - [@opanait-wr](https://github.com/opanait-wr)
 - [@openedev](https://github.com/openedev)
-- [@otavio](https://github.com/otavio)
 - [@ovpanait](https://github.com/ovpanait)
 - [@p-priyanka-jain](https://github.com/p-priyanka-jain)
 - [@panicking](https://github.com/panicking)
